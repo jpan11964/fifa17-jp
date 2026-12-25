@@ -1,9 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "1.0.1",
-  "apkUrl": "https://github.com/jpan11964/fifa17-jp/releases/download/v1.0.1/FIFA17-JP-1.0.1.apk",
-  "apkSize": 148044593,
-  "sha256": "de63ea2a3b1341b31c7e350a87f8cb8ae004ad5cbe351ef7445f68f09e326e32",
-  "notes_th": "- สำหรับผู้ที่เจอปัญหาแขน ขา หรือเสื้อของนักเตะหลุดออกจากกัน บนเครื่อง Snapdragon (GPU Adreno) เท่านั้น หากไม่มีปัญหานี้ ยังไม่ต้องอัปเดตก็ได้",
-  "notes_en": "- Only for players whose footballers have arms, legs or shirts coming apart on Snapdragon phones (Adreno GPU). Without this problem you do not need to update yet"
+  "versionCode": 13,
+  "versionName": "1.0.2",
+  "apkUrl": "https://github.com/jpan11964/fifa17-jp/releases/download/v1.0.2/FIFA17-JP-1.0.2.apk",
+  "apkSize": 148067145,
+  "sha256": "188337fee3ef10785ea23346ed56918ec27f74d0f1656c3d6622eba19e766ce2",
+  "notes_th": "- เพิ่มหน้า GPU: ดาวน์โหลดและใช้ไดรเวอร์การ์ดจอได้ มีคำแนะนำตามชิป (ใช้ของระบบเป็นหลัก)\n- คุมความร้อนใหม่: ลดภาพทีละขั้นก่อนถึงอุณหภูมิที่ตั้งไว้ และเลือก FPS ตอนใกล้ร้อนได้\n- แก้: บางช่วงในแมตช์ถูกล็อก 30 FPS ตอนเครื่องร้อน\n- แก้: แพตช์ภาษาไทยที่ลงทับแพตช์ GJR ตัวหนังสือเป็น ____\n- ปุ่ม D-pad, LB, LT, RB, RT และอนาล็อกขวา ซ่อนไว้ตั้งแต่แรก เปิดได้ในหน้าปุ่มควบคุม",
+  "notes_en": "- New GPU page: download and use graphics drivers, with advice per chip (the system driver stays the first choice)\n- New heat control: the picture steps down bit by bit before the temperature limit, with a choice of FPS near the limit\n- Fixed: parts of a match were held at 30 FPS when the phone was hot\n- Fixed: the Thai language patch on top of the GJR patch showed ____ instead of letters\n- D-pad, LB, LT, RB, RT and the right stick are hidden by default; turn them on in Controls"
 }
